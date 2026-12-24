@@ -32,16 +32,15 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Central Bank of Solomon Islands — 8 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-24 by Central Bank of Solomon Islands — 7 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| SBD | AUD | indicative | 0.1872 |
-| SBD | CNY | indicative | 0.8163 |
-| SBD | EUR | indicative | 0.1137 |
-| SBD | GBP | indicative | 0.0951 |
-| SBD | JPY | indicative | 19.68 |
-| SBD | NZD | indicative | 0.2259 |
+| SBD | AUD | indicative | 0.1871 |
+| SBD | CNY | indicative | 0.816 |
+| SBD | EUR | indicative | 0.114 |
+| SBD | JPY | indicative | 19.7 |
+| SBD | NZD | indicative | 0.2264 |
 | SBD | USD | indicative | 0.1217 |
 | SBD | XDR | indicative | 0.0916 |
 
